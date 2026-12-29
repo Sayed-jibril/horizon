@@ -45,6 +45,7 @@ import { GridCompareModal, HelpModal, SeasonalCalendarModal, SplitSwipeModal } f
 import { AssistantDrawer } from "./components/AssistantDrawer";
 import { CustomSelect } from "./components/CustomSelect";
 import { LandingPage } from "./components/LandingPage";
+import { FallbackMap2D } from "./components/FallbackMap2D";
 
 const API_BASE =
   import.meta.env.VITE_API_BASE ??
@@ -408,6 +409,7 @@ export default function App() {
     measureModeRef.current = measureMode;
   }, [measureMode]);
   const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
+  const [webglUnavailable, setWebglUnavailable] = useState<boolean>(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const [showCalendar, setShowCalendar] = useState<boolean>(false);
@@ -618,7 +620,7 @@ export default function App() {
       });
       mapRef.current = map;
     } catch {
-      showToastMsg("WebGL is unavailable in this browser — showing data explorer without 3D map tiles");
+      setWebglUnavailable(true);
     }
 
     return () => {
@@ -1258,6 +1260,32 @@ export default function App() {
         />
       )}
       <div ref={mapContainerRef} style={{ width: "100%", height: "100%" }} />
+      {webglUnavailable && !showLanding && (
+        <FallbackMap2D
+          cleanedWorldFeatures={cleanedWorldFeatures}
+          regions={regions}
+          activeLayer={activeLayer}
+          dekadIdx={dekadIdx}
+          selectedRegionId={selectedRegionId}
+          theme={theme}
+          showWaterpoints={showWaterpoints}
+          showMarkets={showMarkets}
+          waterpoints={waterpoints}
+          markets={markets}
+          getAdjustedValue={getAdjustedValue}
+          classifyMetric={classifyMetric}
+          synthesizeCountryMetrics={synthesizeCountryMetrics}
+          onSelectCountry={(reg) => {
+            setShowAssistant(false);
+            setSelectedStateName(null);
+            setSelectedStateCdi(null);
+            setSelectedCountryName(reg.name);
+            setSelectedMeta({ name: reg.name, centroid: reg.centroid });
+            setSelectedRegionId(reg.id);
+            setPanelOpen(true);
+          }}
+        />
+      )}
 
       {/* Top-Left Google Maps Search Bar */}
       <div className="dews-search-dock">
