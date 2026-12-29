@@ -1,0 +1,23 @@
+# Python & Virtualenv
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets, Encrypted Vault & Env Files (NEVER commit)
+backend/.vault/
+.vault/
+*.enc
+*.key
+.env
+.env.*
+api.txt
+
+# Node / Vite / Vercel
+frontend/node_modules/
+node_modules/
+frontend/dist/
+.vercel/
+.DS_Store
+Thumbs.db

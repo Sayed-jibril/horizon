@@ -1,0 +1,1882 @@
+[
+  {
+    "iso_num": "716",
+    "name": "Zimbabwe",
+    "centroid": [
+      29.65,
+      -19.16
+    ]
+  },
+  {
+    "iso_num": "894",
+    "name": "Zambia",
+    "centroid": [
+      28.81,
+      -12.51
+    ]
+  },
+  {
+    "iso_num": "887",
+    "name": "Yemen",
+    "centroid": [
+      47.07,
+      16.08
+    ]
+  },
+  {
+    "iso_num": "704",
+    "name": "Vietnam",
+    "centroid": [
+      104,
+      10.29
+    ]
+  },
+  {
+    "iso_num": "862",
+    "name": "Venezuela",
+    "centroid": [
+      -60.83,
+      9.17
+    ]
+  },
+  {
+    "iso_num": "336",
+    "name": "Vatican",
+    "centroid": [
+      12.43,
+      41.9
+    ]
+  },
+  {
+    "iso_num": "548",
+    "name": "Vanuatu",
+    "centroid": [
+      166.87,
+      -15.15
+    ]
+  },
+  {
+    "iso_num": "860",
+    "name": "Uzbekistan",
+    "centroid": [
+      65.74,
+      41.26
+    ]
+  },
+  {
+    "iso_num": "858",
+    "name": "Uruguay",
+    "centroid": [
+      -56.02,
+      -32.3
+    ]
+  },
+  {
+    "iso_num": "583",
+    "name": "Micronesia",
+    "centroid": [
+      162.96,
+      5.31
+    ]
+  },
+  {
+    "iso_num": "584",
+    "name": "Marshall Is.",
+    "centroid": [
+      169.65,
+      5.89
+    ]
+  },
+  {
+    "iso_num": "580",
+    "name": "N. Mariana Is.",
+    "centroid": [
+      145.68,
+      18.77
+    ]
+  },
+  {
+    "iso_num": "850",
+    "name": "U.S. Virgin Is.",
+    "centroid": [
+      -64.91,
+      18.35
+    ]
+  },
+  {
+    "iso_num": "316",
+    "name": "Guam",
+    "centroid": [
+      144.77,
+      13.43
+    ]
+  },
+  {
+    "iso_num": "016",
+    "name": "American Samoa",
+    "centroid": [
+      -170.71,
+      -14.31
+    ]
+  },
+  {
+    "iso_num": "630",
+    "name": "Puerto Rico",
+    "centroid": [
+      -66.51,
+      18.22
+    ]
+  },
+  {
+    "iso_num": "840",
+    "name": "United States of America",
+    "centroid": [
+      -132.78,
+      56.59
+    ]
+  },
+  {
+    "iso_num": "239",
+    "name": "S. Geo. and the Is.",
+    "centroid": [
+      -26.33,
+      -58.42
+    ]
+  },
+  {
+    "iso_num": "086",
+    "name": "Br. Indian Ocean Ter.",
+    "centroid": [
+      72.45,
+      -7.32
+    ]
+  },
+  {
+    "iso_num": "654",
+    "name": "Saint Helena",
+    "centroid": [
+      -5.71,
+      -15.96
+    ]
+  },
+  {
+    "iso_num": "612",
+    "name": "Pitcairn Is.",
+    "centroid": [
+      -128.31,
+      -24.37
+    ]
+  },
+  {
+    "iso_num": "660",
+    "name": "Anguilla",
+    "centroid": [
+      -63.05,
+      18.23
+    ]
+  },
+  {
+    "iso_num": "238",
+    "name": "Falkland Is.",
+    "centroid": [
+      -58.66,
+      -51.69
+    ]
+  },
+  {
+    "iso_num": "136",
+    "name": "Cayman Is.",
+    "centroid": [
+      -81.3,
+      19.33
+    ]
+  },
+  {
+    "iso_num": "060",
+    "name": "Bermuda",
+    "centroid": [
+      -64.77,
+      32.31
+    ]
+  },
+  {
+    "iso_num": "092",
+    "name": "British Virgin Is.",
+    "centroid": [
+      -64.41,
+      18.48
+    ]
+  },
+  {
+    "iso_num": "796",
+    "name": "Turks and Caicos Is.",
+    "centroid": [
+      -71.72,
+      21.8
+    ]
+  },
+  {
+    "iso_num": "500",
+    "name": "Montserrat",
+    "centroid": [
+      -62.18,
+      16.75
+    ]
+  },
+  {
+    "iso_num": "832",
+    "name": "Jersey",
+    "centroid": [
+      -2.1,
+      49.21
+    ]
+  },
+  {
+    "iso_num": "831",
+    "name": "Guernsey",
+    "centroid": [
+      -2.56,
+      49.48
+    ]
+  },
+  {
+    "iso_num": "833",
+    "name": "Isle of Man",
+    "centroid": [
+      -4.55,
+      54.22
+    ]
+  },
+  {
+    "iso_num": "826",
+    "name": "United Kingdom",
+    "centroid": [
+      -3.21,
+      54.23
+    ]
+  },
+  {
+    "iso_num": "784",
+    "name": "United Arab Emirates",
+    "centroid": [
+      54.48,
+      24.19
+    ]
+  },
+  {
+    "iso_num": "804",
+    "name": "Ukraine",
+    "centroid": [
+      30.99,
+      48.76
+    ]
+  },
+  {
+    "iso_num": "800",
+    "name": "Uganda",
+    "centroid": [
+      32.13,
+      1.38
+    ]
+  },
+  {
+    "iso_num": "795",
+    "name": "Turkmenistan",
+    "centroid": [
+      53.07,
+      38.94
+    ]
+  },
+  {
+    "iso_num": "792",
+    "name": "Turkey",
+    "centroid": [
+      25.86,
+      40.17
+    ]
+  },
+  {
+    "iso_num": "788",
+    "name": "Tunisia",
+    "centroid": [
+      9.77,
+      34.24
+    ]
+  },
+  {
+    "iso_num": "780",
+    "name": "Trinidad and Tobago",
+    "centroid": [
+      -60.68,
+      11.24
+    ]
+  },
+  {
+    "iso_num": "776",
+    "name": "Tonga",
+    "centroid": [
+      -175.21,
+      -21.15
+    ]
+  },
+  {
+    "iso_num": "768",
+    "name": "Togo",
+    "centroid": [
+      0.73,
+      8.7
+    ]
+  },
+  {
+    "iso_num": "626",
+    "name": "Timor-Leste",
+    "centroid": [
+      125.6,
+      -8.2
+    ]
+  },
+  {
+    "iso_num": "764",
+    "name": "Thailand",
+    "centroid": [
+      102.58,
+      11.65
+    ]
+  },
+  {
+    "iso_num": "834",
+    "name": "Tanzania",
+    "centroid": [
+      39.39,
+      -6.18
+    ]
+  },
+  {
+    "iso_num": "762",
+    "name": "Tajikistan",
+    "centroid": [
+      70.75,
+      38.87
+    ]
+  },
+  {
+    "iso_num": "158",
+    "name": "Taiwan",
+    "centroid": [
+      120.99,
+      23.64
+    ]
+  },
+  {
+    "iso_num": "760",
+    "name": "Syria",
+    "centroid": [
+      38.04,
+      35.12
+    ]
+  },
+  {
+    "iso_num": "756",
+    "name": "Switzerland",
+    "centroid": [
+      8.31,
+      46.74
+    ]
+  },
+  {
+    "iso_num": "752",
+    "name": "Sweden",
+    "centroid": [
+      18.56,
+      57.47
+    ]
+  },
+  {
+    "iso_num": "748",
+    "name": "eSwatini",
+    "centroid": [
+      31.57,
+      -26.46
+    ]
+  },
+  {
+    "iso_num": "740",
+    "name": "Suriname",
+    "centroid": [
+      -56.07,
+      3.73
+    ]
+  },
+  {
+    "iso_num": "728",
+    "name": "S. Sudan",
+    "centroid": [
+      30.35,
+      7.9
+    ]
+  },
+  {
+    "iso_num": "729",
+    "name": "Sudan",
+    "centroid": [
+      30.13,
+      13.98
+    ]
+  },
+  {
+    "iso_num": "144",
+    "name": "Sri Lanka",
+    "centroid": [
+      79.9,
+      9.69
+    ]
+  },
+  {
+    "iso_num": "724",
+    "name": "Spain",
+    "centroid": [
+      1.5,
+      38.7
+    ]
+  },
+  {
+    "iso_num": "410",
+    "name": "South Korea",
+    "centroid": [
+      127.37,
+      36.09
+    ]
+  },
+  {
+    "iso_num": "710",
+    "name": "South Africa",
+    "centroid": [
+      24.31,
+      -28.16
+    ]
+  },
+  {
+    "iso_num": "706",
+    "name": "Somalia",
+    "centroid": [
+      45.8,
+      5.5
+    ]
+  },
+  {
+    "iso_num": "090",
+    "name": "Solomon Is.",
+    "centroid": [
+      159.62,
+      -8.46
+    ]
+  },
+  {
+    "iso_num": "703",
+    "name": "Slovakia",
+    "centroid": [
+      19.62,
+      48.84
+    ]
+  },
+  {
+    "iso_num": "705",
+    "name": "Slovenia",
+    "centroid": [
+      14.84,
+      46.12
+    ]
+  },
+  {
+    "iso_num": "702",
+    "name": "Singapore",
+    "centroid": [
+      103.87,
+      1.37
+    ]
+  },
+  {
+    "iso_num": "694",
+    "name": "Sierra Leone",
+    "centroid": [
+      -11.87,
+      8.63
+    ]
+  },
+  {
+    "iso_num": "690",
+    "name": "Seychelles",
+    "centroid": [
+      55.48,
+      -4.68
+    ]
+  },
+  {
+    "iso_num": "688",
+    "name": "Serbia",
+    "centroid": [
+      20.76,
+      44.25
+    ]
+  },
+  {
+    "iso_num": "686",
+    "name": "Senegal",
+    "centroid": [
+      -14.38,
+      14.03
+    ]
+  },
+  {
+    "iso_num": "682",
+    "name": "Saudi Arabia",
+    "centroid": [
+      36.74,
+      25.52
+    ]
+  },
+  {
+    "iso_num": "678",
+    "name": "São Tomé and Principe",
+    "centroid": [
+      7.41,
+      1.62
+    ]
+  },
+  {
+    "iso_num": "674",
+    "name": "San Marino",
+    "centroid": [
+      12.47,
+      43.94
+    ]
+  },
+  {
+    "iso_num": "882",
+    "name": "Samoa",
+    "centroid": [
+      -172.46,
+      -13.62
+    ]
+  },
+  {
+    "iso_num": "670",
+    "name": "St. Vin. and Gren.",
+    "centroid": [
+      -61.19,
+      13.25
+    ]
+  },
+  {
+    "iso_num": "662",
+    "name": "Saint Lucia",
+    "centroid": [
+      -60.97,
+      13.91
+    ]
+  },
+  {
+    "iso_num": "659",
+    "name": "St. Kitts and Nevis",
+    "centroid": [
+      -62.57,
+      17.15
+    ]
+  },
+  {
+    "iso_num": "646",
+    "name": "Rwanda",
+    "centroid": [
+      29.91,
+      -2.01
+    ]
+  },
+  {
+    "iso_num": "643",
+    "name": "Russia",
+    "centroid": [
+      145.9,
+      43.44
+    ]
+  },
+  {
+    "iso_num": "642",
+    "name": "Romania",
+    "centroid": [
+      24.53,
+      45.84
+    ]
+  },
+  {
+    "iso_num": "634",
+    "name": "Qatar",
+    "centroid": [
+      51.19,
+      25.2
+    ]
+  },
+  {
+    "iso_num": "620",
+    "name": "Portugal",
+    "centroid": [
+      -17.01,
+      32.77
+    ]
+  },
+  {
+    "iso_num": "616",
+    "name": "Poland",
+    "centroid": [
+      19.1,
+      51.4
+    ]
+  },
+  {
+    "iso_num": "608",
+    "name": "Philippines",
+    "centroid": [
+      121.86,
+      15.08
+    ]
+  },
+  {
+    "iso_num": "604",
+    "name": "Peru",
+    "centroid": [
+      -73.98,
+      -7.43
+    ]
+  },
+  {
+    "iso_num": "600",
+    "name": "Paraguay",
+    "centroid": [
+      -57.58,
+      -23.74
+    ]
+  },
+  {
+    "iso_num": "598",
+    "name": "Papua New Guinea",
+    "centroid": [
+      152.08,
+      -3.63
+    ]
+  },
+  {
+    "iso_num": "591",
+    "name": "Panama",
+    "centroid": [
+      -80.18,
+      8.5
+    ]
+  },
+  {
+    "iso_num": "585",
+    "name": "Palau",
+    "centroid": [
+      131.16,
+      3.04
+    ]
+  },
+  {
+    "iso_num": "586",
+    "name": "Pakistan",
+    "centroid": [
+      69.8,
+      30.18
+    ]
+  },
+  {
+    "iso_num": "512",
+    "name": "Oman",
+    "centroid": [
+      58.76,
+      20.36
+    ]
+  },
+  {
+    "iso_num": "578",
+    "name": "Norway",
+    "centroid": [
+      15.11,
+      65.25
+    ]
+  },
+  {
+    "iso_num": "408",
+    "name": "North Korea",
+    "centroid": [
+      127.4,
+      40.41
+    ]
+  },
+  {
+    "iso_num": "566",
+    "name": "Nigeria",
+    "centroid": [
+      7.25,
+      4.45
+    ]
+  },
+  {
+    "iso_num": "562",
+    "name": "Niger",
+    "centroid": [
+      6.34,
+      15.32
+    ]
+  },
+  {
+    "iso_num": "558",
+    "name": "Nicaragua",
+    "centroid": [
+      -84.82,
+      13.08
+    ]
+  },
+  {
+    "iso_num": "554",
+    "name": "New Zealand",
+    "centroid": [
+      170.78,
+      -43.65
+    ]
+  },
+  {
+    "iso_num": "570",
+    "name": "Niue",
+    "centroid": [
+      -169.86,
+      -19.04
+    ]
+  },
+  {
+    "iso_num": "184",
+    "name": "Cook Is.",
+    "centroid": [
+      -159.78,
+      -21.23
+    ]
+  },
+  {
+    "iso_num": "528",
+    "name": "Netherlands",
+    "centroid": [
+      5.59,
+      51.81
+    ]
+  },
+  {
+    "iso_num": "533",
+    "name": "Aruba",
+    "centroid": [
+      -69.97,
+      12.51
+    ]
+  },
+  {
+    "iso_num": "531",
+    "name": "Curaçao",
+    "centroid": [
+      -68.97,
+      12.21
+    ]
+  },
+  {
+    "iso_num": "524",
+    "name": "Nepal",
+    "centroid": [
+      84.32,
+      28.1
+    ]
+  },
+  {
+    "iso_num": "520",
+    "name": "Nauru",
+    "centroid": [
+      166.94,
+      -0.52
+    ]
+  },
+  {
+    "iso_num": "516",
+    "name": "Namibia",
+    "centroid": [
+      18.14,
+      -21.82
+    ]
+  },
+  {
+    "iso_num": "508",
+    "name": "Mozambique",
+    "centroid": [
+      35.34,
+      -17.32
+    ]
+  },
+  {
+    "iso_num": "504",
+    "name": "Morocco",
+    "centroid": [
+      -9.01,
+      28.5
+    ]
+  },
+  {
+    "iso_num": "732",
+    "name": "W. Sahara",
+    "centroid": [
+      -12.35,
+      24.44
+    ]
+  },
+  {
+    "iso_num": "499",
+    "name": "Montenegro",
+    "centroid": [
+      19.26,
+      42.82
+    ]
+  },
+  {
+    "iso_num": "496",
+    "name": "Mongolia",
+    "centroid": [
+      102.88,
+      47.78
+    ]
+  },
+  {
+    "iso_num": "498",
+    "name": "Moldova",
+    "centroid": [
+      28.53,
+      47.08
+    ]
+  },
+  {
+    "iso_num": "492",
+    "name": "Monaco",
+    "centroid": [
+      7.41,
+      43.75
+    ]
+  },
+  {
+    "iso_num": "484",
+    "name": "Mexico",
+    "centroid": [
+      -102.91,
+      24.05
+    ]
+  },
+  {
+    "iso_num": "480",
+    "name": "Mauritius",
+    "centroid": [
+      57.55,
+      -20.3
+    ]
+  },
+  {
+    "iso_num": "478",
+    "name": "Mauritania",
+    "centroid": [
+      -16.41,
+      19.74
+    ]
+  },
+  {
+    "iso_num": "470",
+    "name": "Malta",
+    "centroid": [
+      14.47,
+      35.88
+    ]
+  },
+  {
+    "iso_num": "466",
+    "name": "Mali",
+    "centroid": [
+      -5.43,
+      14.82
+    ]
+  },
+  {
+    "iso_num": "462",
+    "name": "Maldives",
+    "centroid": [
+      73.41,
+      3.26
+    ]
+  },
+  {
+    "iso_num": "458",
+    "name": "Malaysia",
+    "centroid": [
+      102.03,
+      4.32
+    ]
+  },
+  {
+    "iso_num": "454",
+    "name": "Malawi",
+    "centroid": [
+      34.71,
+      -12.06
+    ]
+  },
+  {
+    "iso_num": "450",
+    "name": "Madagascar",
+    "centroid": [
+      46.87,
+      -17.91
+    ]
+  },
+  {
+    "iso_num": "807",
+    "name": "Macedonia",
+    "centroid": [
+      21.64,
+      41.63
+    ]
+  },
+  {
+    "iso_num": "442",
+    "name": "Luxembourg",
+    "centroid": [
+      6.06,
+      49.76
+    ]
+  },
+  {
+    "iso_num": "440",
+    "name": "Lithuania",
+    "centroid": [
+      21.03,
+      55.43
+    ]
+  },
+  {
+    "iso_num": "438",
+    "name": "Liechtenstein",
+    "centroid": [
+      9.55,
+      47.14
+    ]
+  },
+  {
+    "iso_num": "434",
+    "name": "Libya",
+    "centroid": [
+      17.64,
+      28.2
+    ]
+  },
+  {
+    "iso_num": "430",
+    "name": "Liberia",
+    "centroid": [
+      -9.11,
+      6.99
+    ]
+  },
+  {
+    "iso_num": "426",
+    "name": "Lesotho",
+    "centroid": [
+      28.2,
+      -29.68
+    ]
+  },
+  {
+    "iso_num": "422",
+    "name": "Lebanon",
+    "centroid": [
+      35.97,
+      33.86
+    ]
+  },
+  {
+    "iso_num": "428",
+    "name": "Latvia",
+    "centroid": [
+      25.36,
+      56.85
+    ]
+  },
+  {
+    "iso_num": "418",
+    "name": "Laos",
+    "centroid": [
+      103.8,
+      18.44
+    ]
+  },
+  {
+    "iso_num": "417",
+    "name": "Kyrgyzstan",
+    "centroid": [
+      73.36,
+      41.02
+    ]
+  },
+  {
+    "iso_num": "414",
+    "name": "Kuwait",
+    "centroid": [
+      48.2,
+      29.78
+    ]
+  },
+  {
+    "iso_num": "undefined",
+    "name": "Kosovo",
+    "centroid": [
+      20.83,
+      42.6
+    ]
+  },
+  {
+    "iso_num": "296",
+    "name": "Kiribati",
+    "centroid": [
+      172.94,
+      3.12
+    ]
+  },
+  {
+    "iso_num": "404",
+    "name": "Kenya",
+    "centroid": [
+      41.06,
+      -2.1
+    ]
+  },
+  {
+    "iso_num": "398",
+    "name": "Kazakhstan",
+    "centroid": [
+      50.09,
+      44.95
+    ]
+  },
+  {
+    "iso_num": "400",
+    "name": "Jordan",
+    "centroid": [
+      36.73,
+      31.34
+    ]
+  },
+  {
+    "iso_num": "392",
+    "name": "Japan",
+    "centroid": [
+      133.3,
+      36.23
+    ]
+  },
+  {
+    "iso_num": "388",
+    "name": "Jamaica",
+    "centroid": [
+      -77.28,
+      18.12
+    ]
+  },
+  {
+    "iso_num": "380",
+    "name": "Italy",
+    "centroid": [
+      11.9,
+      43.86
+    ]
+  },
+  {
+    "iso_num": "376",
+    "name": "Israel",
+    "centroid": [
+      35.21,
+      31.89
+    ]
+  },
+  {
+    "iso_num": "275",
+    "name": "Palestine",
+    "centroid": [
+      34.37,
+      31.42
+    ]
+  },
+  {
+    "iso_num": "372",
+    "name": "Ireland",
+    "centroid": [
+      -10.05,
+      53.96
+    ]
+  },
+  {
+    "iso_num": "368",
+    "name": "Iraq",
+    "centroid": [
+      44.58,
+      33.79
+    ]
+  },
+  {
+    "iso_num": "364",
+    "name": "Iran",
+    "centroid": [
+      55.76,
+      26.78
+    ]
+  },
+  {
+    "iso_num": "360",
+    "name": "Indonesia",
+    "centroid": [
+      97.56,
+      1.09
+    ]
+  },
+  {
+    "iso_num": "356",
+    "name": "India",
+    "centroid": [
+      82.7,
+      24.93
+    ]
+  },
+  {
+    "iso_num": "352",
+    "name": "Iceland",
+    "centroid": [
+      -19.87,
+      65.31
+    ]
+  },
+  {
+    "iso_num": "348",
+    "name": "Hungary",
+    "centroid": [
+      19.42,
+      47.23
+    ]
+  },
+  {
+    "iso_num": "340",
+    "name": "Honduras",
+    "centroid": [
+      -86.25,
+      14.62
+    ]
+  },
+  {
+    "iso_num": "332",
+    "name": "Haiti",
+    "centroid": [
+      -72.72,
+      18.81
+    ]
+  },
+  {
+    "iso_num": "328",
+    "name": "Guyana",
+    "centroid": [
+      -58.82,
+      4.37
+    ]
+  },
+  {
+    "iso_num": "624",
+    "name": "Guinea-Bissau",
+    "centroid": [
+      -15.11,
+      11.87
+    ]
+  },
+  {
+    "iso_num": "324",
+    "name": "Guinea",
+    "centroid": [
+      -10.71,
+      10.11
+    ]
+  },
+  {
+    "iso_num": "320",
+    "name": "Guatemala",
+    "centroid": [
+      -90.23,
+      15.56
+    ]
+  },
+  {
+    "iso_num": "308",
+    "name": "Grenada",
+    "centroid": [
+      -61.7,
+      12.1
+    ]
+  },
+  {
+    "iso_num": "300",
+    "name": "Greece",
+    "centroid": [
+      27.84,
+      36.59
+    ]
+  },
+  {
+    "iso_num": "288",
+    "name": "Ghana",
+    "centroid": [
+      -1.08,
+      8.3
+    ]
+  },
+  {
+    "iso_num": "276",
+    "name": "Germany",
+    "centroid": [
+      10.26,
+      50.69
+    ]
+  },
+  {
+    "iso_num": "268",
+    "name": "Georgia",
+    "centroid": [
+      43.85,
+      42.06
+    ]
+  },
+  {
+    "iso_num": "270",
+    "name": "Gambia",
+    "centroid": [
+      -15.51,
+      13.44
+    ]
+  },
+  {
+    "iso_num": "266",
+    "name": "Gabon",
+    "centroid": [
+      11.62,
+      -0.86
+    ]
+  },
+  {
+    "iso_num": "250",
+    "name": "France",
+    "centroid": [
+      9.04,
+      42.25
+    ]
+  },
+  {
+    "iso_num": "666",
+    "name": "St. Pierre and Miquelon",
+    "centroid": [
+      -56.17,
+      46.78
+    ]
+  },
+  {
+    "iso_num": "876",
+    "name": "Wallis and Futuna Is.",
+    "centroid": [
+      -176.16,
+      -13.29
+    ]
+  },
+  {
+    "iso_num": "663",
+    "name": "St-Martin",
+    "centroid": [
+      -63.05,
+      18.09
+    ]
+  },
+  {
+    "iso_num": "652",
+    "name": "St-Barthélemy",
+    "centroid": [
+      -62.84,
+      17.9
+    ]
+  },
+  {
+    "iso_num": "258",
+    "name": "Fr. Polynesia",
+    "centroid": [
+      -151.48,
+      -16.63
+    ]
+  },
+  {
+    "iso_num": "540",
+    "name": "New Caledonia",
+    "centroid": [
+      165.49,
+      -21.32
+    ]
+  },
+  {
+    "iso_num": "260",
+    "name": "Fr. S. Antarctic Lands",
+    "centroid": [
+      69.56,
+      -49.28
+    ]
+  },
+  {
+    "iso_num": "248",
+    "name": "Åland",
+    "centroid": [
+      19.95,
+      60.27
+    ]
+  },
+  {
+    "iso_num": "246",
+    "name": "Finland",
+    "centroid": [
+      25.36,
+      64.83
+    ]
+  },
+  {
+    "iso_num": "242",
+    "name": "Fiji",
+    "centroid": [
+      179.32,
+      -16.6
+    ]
+  },
+  {
+    "iso_num": "231",
+    "name": "Ethiopia",
+    "centroid": [
+      38.94,
+      9.16
+    ]
+  },
+  {
+    "iso_num": "233",
+    "name": "Estonia",
+    "centroid": [
+      25.86,
+      58.51
+    ]
+  },
+  {
+    "iso_num": "232",
+    "name": "Eritrea",
+    "centroid": [
+      39.21,
+      15.06
+    ]
+  },
+  {
+    "iso_num": "226",
+    "name": "Eq. Guinea",
+    "centroid": [
+      8.66,
+      3.51
+    ]
+  },
+  {
+    "iso_num": "222",
+    "name": "El Salvador",
+    "centroid": [
+      -88.82,
+      13.85
+    ]
+  },
+  {
+    "iso_num": "818",
+    "name": "Egypt",
+    "centroid": [
+      30.8,
+      27.64
+    ]
+  },
+  {
+    "iso_num": "218",
+    "name": "Ecuador",
+    "centroid": [
+      -78.58,
+      -2.02
+    ]
+  },
+  {
+    "iso_num": "214",
+    "name": "Dominican Rep.",
+    "centroid": [
+      -70.51,
+      18.83
+    ]
+  },
+  {
+    "iso_num": "212",
+    "name": "Dominica",
+    "centroid": [
+      -61.36,
+      15.44
+    ]
+  },
+  {
+    "iso_num": "262",
+    "name": "Djibouti",
+    "centroid": [
+      42.63,
+      11.75
+    ]
+  },
+  {
+    "iso_num": "304",
+    "name": "Greenland",
+    "centroid": [
+      -41.78,
+      72.47
+    ]
+  },
+  {
+    "iso_num": "234",
+    "name": "Faeroe Is.",
+    "centroid": [
+      -6.74,
+      61.84
+    ]
+  },
+  {
+    "iso_num": "208",
+    "name": "Denmark",
+    "centroid": [
+      11.86,
+      55.59
+    ]
+  },
+  {
+    "iso_num": "203",
+    "name": "Czechia",
+    "centroid": [
+      15.44,
+      49.88
+    ]
+  },
+  {
+    "iso_num": "196",
+    "name": "Cyprus",
+    "centroid": [
+      33.21,
+      34.95
+    ]
+  },
+  {
+    "iso_num": "192",
+    "name": "Cuba",
+    "centroid": [
+      -79.26,
+      21.62
+    ]
+  },
+  {
+    "iso_num": "191",
+    "name": "Croatia",
+    "centroid": [
+      16.6,
+      45.12
+    ]
+  },
+  {
+    "iso_num": "384",
+    "name": "Côte d'Ivoire",
+    "centroid": [
+      -3.15,
+      5.12
+    ]
+  },
+  {
+    "iso_num": "188",
+    "name": "Costa Rica",
+    "centroid": [
+      -84.03,
+      9.75
+    ]
+  },
+  {
+    "iso_num": "180",
+    "name": "Dem. Rep. Congo",
+    "centroid": [
+      23.72,
+      -4.55
+    ]
+  },
+  {
+    "iso_num": "178",
+    "name": "Congo",
+    "centroid": [
+      14.37,
+      -1.14
+    ]
+  },
+  {
+    "iso_num": "174",
+    "name": "Comoros",
+    "centroid": [
+      44.42,
+      -12.19
+    ]
+  },
+  {
+    "iso_num": "170",
+    "name": "Colombia",
+    "centroid": [
+      -72.69,
+      3.48
+    ]
+  },
+  {
+    "iso_num": "156",
+    "name": "China",
+    "centroid": [
+      118.13,
+      24.5
+    ]
+  },
+  {
+    "iso_num": "446",
+    "name": "Macao",
+    "centroid": [
+      113.5,
+      22.22
+    ]
+  },
+  {
+    "iso_num": "344",
+    "name": "Hong Kong",
+    "centroid": [
+      114.14,
+      22.46
+    ]
+  },
+  {
+    "iso_num": "152",
+    "name": "Chile",
+    "centroid": [
+      -109.33,
+      -27.12
+    ]
+  },
+  {
+    "iso_num": "148",
+    "name": "Chad",
+    "centroid": [
+      18.98,
+      12.79
+    ]
+  },
+  {
+    "iso_num": "140",
+    "name": "Central African Rep.",
+    "centroid": [
+      20.08,
+      6.39
+    ]
+  },
+  {
+    "iso_num": "132",
+    "name": "Cabo Verde",
+    "centroid": [
+      -25.19,
+      17.04
+    ]
+  },
+  {
+    "iso_num": "124",
+    "name": "Canada",
+    "centroid": [
+      -132.41,
+      53.76
+    ]
+  },
+  {
+    "iso_num": "120",
+    "name": "Cameroon",
+    "centroid": [
+      12.99,
+      6.25
+    ]
+  },
+  {
+    "iso_num": "116",
+    "name": "Cambodia",
+    "centroid": [
+      103.02,
+      11.32
+    ]
+  },
+  {
+    "iso_num": "104",
+    "name": "Myanmar",
+    "centroid": [
+      96.94,
+      19.97
+    ]
+  },
+  {
+    "iso_num": "108",
+    "name": "Burundi",
+    "centroid": [
+      30,
+      -3.05
+    ]
+  },
+  {
+    "iso_num": "854",
+    "name": "Burkina Faso",
+    "centroid": [
+      -1.6,
+      11.97
+    ]
+  },
+  {
+    "iso_num": "100",
+    "name": "Bulgaria",
+    "centroid": [
+      24.96,
+      42.61
+    ]
+  },
+  {
+    "iso_num": "096",
+    "name": "Brunei",
+    "centroid": [
+      115.18,
+      4.61
+    ]
+  },
+  {
+    "iso_num": "076",
+    "name": "Brazil",
+    "centroid": [
+      -56.31,
+      -10.4
+    ]
+  },
+  {
+    "iso_num": "072",
+    "name": "Botswana",
+    "centroid": [
+      24.58,
+      -22.52
+    ]
+  },
+  {
+    "iso_num": "070",
+    "name": "Bosnia and Herz.",
+    "centroid": [
+      18.14,
+      44.06
+    ]
+  },
+  {
+    "iso_num": "068",
+    "name": "Bolivia",
+    "centroid": [
+      -65.14,
+      -16.55
+    ]
+  },
+  {
+    "iso_num": "064",
+    "name": "Bhutan",
+    "centroid": [
+      90.58,
+      27.4
+    ]
+  },
+  {
+    "iso_num": "204",
+    "name": "Benin",
+    "centroid": [
+      2.35,
+      9.7
+    ]
+  },
+  {
+    "iso_num": "084",
+    "name": "Belize",
+    "centroid": [
+      -88.69,
+      17.36
+    ]
+  },
+  {
+    "iso_num": "056",
+    "name": "Belgium",
+    "centroid": [
+      4.72,
+      50.59
+    ]
+  },
+  {
+    "iso_num": "112",
+    "name": "Belarus",
+    "centroid": [
+      28.13,
+      53.52
+    ]
+  },
+  {
+    "iso_num": "052",
+    "name": "Barbados",
+    "centroid": [
+      -59.55,
+      13.16
+    ]
+  },
+  {
+    "iso_num": "050",
+    "name": "Bangladesh",
+    "centroid": [
+      90.36,
+      23.74
+    ]
+  },
+  {
+    "iso_num": "048",
+    "name": "Bahrain",
+    "centroid": [
+      50.55,
+      26.05
+    ]
+  },
+  {
+    "iso_num": "044",
+    "name": "Bahamas",
+    "centroid": [
+      -77.71,
+      24.08
+    ]
+  },
+  {
+    "iso_num": "031",
+    "name": "Azerbaijan",
+    "centroid": [
+      45.4,
+      39.4
+    ]
+  },
+  {
+    "iso_num": "040",
+    "name": "Austria",
+    "centroid": [
+      13.45,
+      47.57
+    ]
+  },
+  {
+    "iso_num": "036",
+    "name": "Australia",
+    "centroid": [
+      134.16,
+      -23.23
+    ]
+  },
+  {
+    "iso_num": "334",
+    "name": "Heard I. and McDonald Is.",
+    "centroid": [
+      73.51,
+      -53.08
+    ]
+  },
+  {
+    "iso_num": "574",
+    "name": "Norfolk Island",
+    "centroid": [
+      167.94,
+      -29.06
+    ]
+  },
+  {
+    "iso_num": "051",
+    "name": "Armenia",
+    "centroid": [
+      45.22,
+      40.13
+    ]
+  },
+  {
+    "iso_num": "032",
+    "name": "Argentina",
+    "centroid": [
+      -65.39,
+      -36.23
+    ]
+  },
+  {
+    "iso_num": "028",
+    "name": "Antigua and Barb.",
+    "centroid": [
+      -61.76,
+      17.07
+    ]
+  },
+  {
+    "iso_num": "024",
+    "name": "Angola",
+    "centroid": [
+      12.5,
+      -5
+    ]
+  },
+  {
+    "iso_num": "020",
+    "name": "Andorra",
+    "centroid": [
+      1.56,
+      42.53
+    ]
+  },
+  {
+    "iso_num": "012",
+    "name": "Algeria",
+    "centroid": [
+      1.79,
+      29.23
+    ]
+  },
+  {
+    "iso_num": "008",
+    "name": "Albania",
+    "centroid": [
+      20.1,
+      41.09
+    ]
+  },
+  {
+    "iso_num": "004",
+    "name": "Afghanistan",
+    "centroid": [
+      67.56,
+      34.94
+    ]
+  },
+  {
+    "iso_num": "534",
+    "name": "Sint Maarten",
+    "centroid": [
+      -63.07,
+      18.05
+    ]
+  }
+]

@@ -1,0 +1,442 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --bg-canvas: #0b1118;
+  --bg-surface: rgba(15, 23, 34, 0.94);
+  --bg-elevated: #16202e;
+  --bg-hover: #1e293b;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.30);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-primary: #0284c7;
+  --accent-drought: #f59e0b;
+  --accent-pasture: #10b981;
+  --accent-water: #06b6d4;
+  --accent-livestock: #eab308;
+  --accent-ai: #8b5cf6;
+  --danger: #ef4444;
+  --success: #22c55e;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.42);
+}
+
+html.light {
+  --bg-canvas: #eef2f6;
+  --bg-surface: rgba(255, 255, 255, 0.95);
+  --bg-elevated: #ffffff;
+  --bg-hover: #f1f5f9;
+  --border-subtle: rgba(15, 23, 42, 0.10);
+  --border-strong: rgba(15, 23, 42, 0.20);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.48);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  user-select: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 1px;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Bespoke Interactive Controls */
+.dews-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+.dews-pill:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.dews-icon-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-sm);
+}
+.dews-icon-btn:hover {
+  background: var(--bg-hover);
+  transform: translateY(-1px);
+}
+
+.dews-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--accent-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+.dews-btn-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.dews-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+.dews-btn-secondary:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+.dews-input {
+  width: 100%;
+  font-size: 12px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.dews-input:hover {
+  border-color: var(--border-strong);
+}
+.dews-input:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+  outline: none;
+}
+
+.dews-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+/* Custom Range Slider */
+input[type="range"].dews-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border-strong);
+  outline: none;
+  cursor: pointer;
+}
+input[type="range"].dews-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  transition: transform 0.12s ease;
+}
+input[type="range"].dews-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+/* MapLibre Controls Polish */
+.maplibregl-ctrl-group {
+  border-radius: 8px !important;
+  overflow: hidden;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: var(--shadow-sm) !important;
+  background: var(--bg-elevated) !important;
+}
+.maplibregl-ctrl-group button {
+  width: 32px !important;
+  height: 32px !important;
+  background: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+}
+.maplibregl-ctrl-group button:hover {
+  background: var(--bg-hover) !important;
+}
+html:not(.light) .maplibregl-ctrl-icon {
+  filter: invert(1) brightness(0.9);
+}
+
+/* Landing Page CTA & Hero Entrance */
+@keyframes dewsHeroIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.dews-landing-hero > * {
+  animation: dewsHeroIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.dews-landing-hero > *:nth-child(2) {
+  animation-delay: 0.08s;
+}
+.dews-landing-hero > *:nth-child(3) {
+  animation-delay: 0.16s;
+}
+.dews-landing-hero > *:nth-child(4) {
+  animation-delay: 0.24s;
+}
+.dews-landing-cta {
+  transition: transform 0.18s ease, box-shadow 0.2s ease, filter 0.18s ease;
+}
+.dews-landing-cta:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 18px 44px rgba(14, 165, 233, 0.55) !important;
+  filter: brightness(1.08);
+}
+
+/* Responsive Dashboard Layout */
+.dews-search-dock {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 300px;
+  max-width: calc(100vw - 28px);
+  z-index: 55;
+}
+
+.dews-top-pills {
+  position: absolute;
+  top: 14px;
+  left: 326px;
+  right: 14px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.dews-top-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.dews-left-drawer {
+  position: absolute;
+  top: 66px;
+  left: 14px;
+  bottom: 130px;
+  width: 344px;
+  max-width: calc(100vw - 28px);
+  z-index: 28;
+}
+
+.dews-legend-dock {
+  position: absolute;
+  bottom: 18px;
+  left: 14px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.dews-timeline-bar {
+  position: absolute;
+  bottom: 18px;
+  right: 54px;
+  z-index: 25;
+  width: min(330px, calc(100vw - 460px));
+}
+
+.dews-map-utils {
+  position: absolute;
+  bottom: 116px;
+  right: 10px;
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dews-copilot-dock {
+  position: absolute;
+  top: 62px;
+  right: 54px;
+  bottom: 66px;
+  width: min(390px, calc(100vw - 68px));
+  z-index: 45;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 960px) {
+  .dews-search-dock {
+    width: calc(100vw - 28px);
+    max-width: 460px;
+  }
+  .dews-top-pills {
+    top: 64px;
+    left: 14px;
+    right: 14px;
+  }
+  .dews-left-drawer {
+    top: 110px;
+    bottom: 84px;
+    z-index: 42;
+  }
+  .dews-legend-card {
+    display: none;
+  }
+  .dews-timeline-bar {
+    bottom: 14px;
+    right: 54px;
+    width: min(300px, calc(100vw - 140px));
+  }
+  .dews-copilot-dock {
+    top: 110px;
+    right: 54px;
+    bottom: 66px;
+    width: min(360px, calc(100vw - 68px));
+  }
+}
+
+@media (max-width: 640px) {
+  .dews-search-dock {
+    top: 10px;
+    left: 10px;
+    width: calc(100vw - 20px);
+    max-width: none;
+  }
+  .dews-top-pills {
+    top: 58px;
+    left: 10px;
+    right: 10px;
+  }
+  .dews-left-drawer {
+    top: 102px;
+    left: 10px;
+    right: 10px;
+    bottom: 68px;
+    width: auto;
+    max-width: none;
+  }
+  .dews-legend-dock {
+    bottom: 64px;
+    left: 10px;
+    max-width: calc(100vw - 68px);
+  }
+  .dews-timeline-bar {
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    width: auto;
+  }
+  .dews-map-utils {
+    bottom: 172px;
+    right: 10px;
+  }
+  .dews-copilot-dock {
+    top: 102px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    width: auto;
+    z-index: 60;
+  }
+  .dews-copilot-drawer {
+    max-width: none !important;
+  }
+}
