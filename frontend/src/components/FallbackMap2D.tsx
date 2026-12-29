@@ -171,10 +171,10 @@ export const FallbackMap2D: React.FC<Props> = ({
           waterpoints.map((wp) => (
             <circle
               key={wp.id}
-              cx={projX(wp.lon)}
-              cy={projY(wp.lat)}
+              cx={projX(wp.coords[0])}
+              cy={projY(wp.coords[1])}
               r={3.2 / zoom}
-              fill={wp.status === "Dry" ? "#dc2626" : wp.status === "Low" ? "#f59e0b" : "#06b6d4"}
+              fill={wp.status === "Non-Functional" ? "#dc2626" : wp.status === "Stressed" ? "#f59e0b" : "#06b6d4"}
               stroke="#ffffff"
               strokeWidth={0.9 / zoom}
             />
@@ -184,8 +184,8 @@ export const FallbackMap2D: React.FC<Props> = ({
           markets.map((m) => (
             <rect
               key={m.id}
-              x={projX(m.lon) - 2.6 / zoom}
-              y={projY(m.lat) - 2.6 / zoom}
+              x={projX(m.coords[0]) - 2.6 / zoom}
+              y={projY(m.coords[1]) - 2.6 / zoom}
               width={5.2 / zoom}
               height={5.2 / zoom}
               fill="#eab308"
