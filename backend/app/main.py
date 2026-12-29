@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import datetime as dt
+import os
 from contextlib import asynccontextmanager
 from typing import Any, Dict, List, Optional
 
@@ -31,8 +32,9 @@ from app.services.rag_assistant import answer_english_query, generate_cap_alert
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    # Pre-warm all 235 world countries' live Open-Meteo telemetry on startup
-    asyncio.create_task(fetch_global_live_telemetry())
+    # Pre-warm all 235 world countries' live Open-Meteo telemetry on persistent servers
+    if not os.environ.get("VERCEL"):
+        asyncio.create_task(fetch_global_live_telemetry())
     yield
 
 
