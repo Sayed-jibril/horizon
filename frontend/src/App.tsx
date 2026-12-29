@@ -584,50 +584,54 @@ export default function App() {
     return () => clearInterval(timer);
   }, [playing]);
 
-  // Initialize MapLibre
+  // Initialize MapLibre only after leaving Landing Page, with WebGL safety guard
   useEffect(() => {
-    if (!mapContainerRef.current || mapRef.current) return;
+    if (showLanding || !mapContainerRef.current || mapRef.current) return;
 
-    const map = new maplibregl.Map({
-      container: mapContainerRef.current,
-      attributionControl: false,
-      renderWorldCopies: false,
-      canvasContextAttributes: { preserveDrawingBuffer: true },
-      style: {
-        version: 8,
-        sources: {
-          basemap: {
-            type: "raster",
-            tiles: [BASEMAP_TILES[basemap].url],
-            tileSize: 256,
-            attribution: "© Esri",
+    try {
+      const map = new maplibregl.Map({
+        container: mapContainerRef.current,
+        attributionControl: false,
+        renderWorldCopies: false,
+        canvasContextAttributes: { preserveDrawingBuffer: true },
+        style: {
+          version: 8,
+          sources: {
+            basemap: {
+              type: "raster",
+              tiles: [BASEMAP_TILES[basemap].url],
+              tileSize: 256,
+              attribution: "© Esri",
+            },
           },
+          layers: [{ id: "basemap-layer", type: "raster", source: "basemap" }],
         },
-        layers: [{ id: "basemap-layer", type: "raster", source: "basemap" }],
-      },
-      center: [15, 18],
-      zoom: 1.55,
-      minZoom: 1.2,
-      maxZoom: 13,
-    });
+        center: [15, 18],
+        zoom: 1.55,
+        minZoom: 1.2,
+        maxZoom: 13,
+      });
 
-    map.addControl(new maplibregl.NavigationControl({ showCompass: true }), "bottom-right");
-    map.on("load", () => {
-      mapLoadedRef.current = true;
-    });
-    mapRef.current = map;
+      map.addControl(new maplibregl.NavigationControl({ showCompass: true }), "bottom-right");
+      map.on("load", () => {
+        mapLoadedRef.current = true;
+      });
+      mapRef.current = map;
+    } catch {
+      showToastMsg("WebGL is unavailable in this browser — showing data explorer without 3D map tiles");
+    }
 
     return () => {
       mapLoadedRef.current = false;
-      map.remove();
+      mapRef.current?.remove();
       mapRef.current = null;
     };
-  }, []);
+  }, [showLanding]);
 
   // Cleanly swap Basemap layer below choropleth layers
   useEffect(() => {
     const map = mapRef.current;
-    if (!map) return;
+    if (!map || showLanding) return;
     const swapTiles = () => {
       if (map.getLayer("basemap-layer")) map.removeLayer("basemap-layer");
       if (map.getSource("basemap")) map.removeSource("basemap");
@@ -807,7 +811,7 @@ export default function App() {
     } else {
       map.once("load", addOrUpdate);
     }
-  }, [regions, cleanedWorldFeatures, activeLayer, dekadIdx, selectedRegionId]);
+  }, [regions, cleanedWorldFeatures, activeLayer, dekadIdx, selectedRegionId, showLanding]);
 
   // Lightweight paint & visibility sync (no GeoJSON rebuild on slider drag or toggle)
   useEffect(() => {
@@ -980,7 +984,7 @@ export default function App() {
     } else {
       map.once("load", updateStates);
     }
-  }, [admin1Raw, activeCountryStates, selectedCountryName, selectedStateName, activeLayer, dekadIdx]);
+  }, [admin1Raw, activeCountryStates, selectedCountryName, selectedStateName, activeLayer, dekadIdx, showLanding]);
 
   // Measure Distance: real GeoJSON points + dashed line on map
   useEffect(() => {
